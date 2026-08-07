@@ -2,7 +2,7 @@
 
 I am a Computer Science student at Florida State University interested in backend engineering, cloud infrastructure, and AI-enabled software systems.
 
-I enjoy designing and building backend systems, from scalable architectures for AI-assisted applications to cloud-based software solutions and database-driven applications.
+I enjoy designing and building reliable backend systems, including scalable architectures for AI-assisted applications to cloud-native software solutions, and database-driven applications.
 
 ## Featured Projects
 
