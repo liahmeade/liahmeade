@@ -1,6 +1,6 @@
 # Hi, I am Jaliah Meade!
 
-I am a senior Computer Science student at Florida State University interested in backend engineering, cloud infrastructure, and AI-enabled software systems.
+I am a Computer Science student at Florida State University interested in backend engineering, cloud infrastructure, and AI-enabled software systems.
 
 I enjoy designing and building backend systems, from scalable architectures for AI-assisted applications to cloud-based software solutions and database-driven applications.
 
@@ -26,6 +26,17 @@ A backend-focused scheduling application designed to streamline employee schedul
 - Improved application reliability through testing, debugging, and iterative development.
 
 **Technologies:** Python, Flask, SQLite, SQL
+
+
+## Research
+
+### Honors in the Major — Designing a Scalable Backend System for AI-Assisted Decision Support Tools
+
+Ongoing undergraduate research focused on designing and evaluating scalable backend architectures for AI-assisted decision support systems.
+
+- Designing API, database, and AI processing layers to support reliable system operation.
+- Evaluating scalability through load testing, performance benchmarking, and system analysis.
+- Exploring architectural strategies including modular design, asynchronous processing, and performance optimization.
 
 
 ## Technical Skills
