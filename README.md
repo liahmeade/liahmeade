@@ -42,4 +42,4 @@ A backend-focused scheduling application designed to streamline employee schedul
 ## Connect With Me
 
 - LinkedIn: [LinkedIn](https://www.linkedin.com/in/jaliah-meade/)
-- Email: [liahmeade@hotmail.com](mailto:your.email@gmail.com)
+- Email: liahmeade@hotmail.com
