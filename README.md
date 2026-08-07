@@ -6,7 +6,7 @@ I enjoy designing and building backend systems, from scalable architectures for 
 
 ## Featured Projects
 
-### ✈️ [Chronicle — AI-Powered Travel Planning Application](https://github.com/liahmeade/TempAppName)
+### ✈️ [Chronicle — AI-Powered Travel Planning Application](https://github.com/liahmeade/Chronicle-Official)
 
 A cloud-native AI travel planning application built with AWS serverless technologies.
 
