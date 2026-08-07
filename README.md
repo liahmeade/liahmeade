@@ -41,5 +41,4 @@ A backend-focused scheduling application designed to streamline employee schedul
 
 ## Connect With Me
 
-- LinkedIn: [https://www.linkedin.com/in/your-link](https://www.linkedin.com/in/your-link)
-- Email: your.email@gmail.com
+[LinkedIn](https://www.linkedin.com/in/jaliah-meade/)
