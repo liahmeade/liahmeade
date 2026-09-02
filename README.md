@@ -17,7 +17,7 @@ A cloud-native AI travel planning application built with AWS serverless technolo
 **Technologies:** Python, AWS Lambda, API Gateway, DynamoDB, Cognito, S3
 
 
-### 📅 [ShiftSync — Shift Scheduling & Swap Management Application](https://github.com/isabellamal/ShiftSync)
+### 📅 [ShiftSync — Shift Scheduling & Swap Management Application](https://github.com/liahmeade/ShiftSync)
 
 A backend-focused scheduling application designed to streamline employee scheduling and shift management.
 
