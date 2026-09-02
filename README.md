@@ -1,8 +1,8 @@
 # Hi, I am Jaliah Meade!
 
-I am a Computer Science student at Florida State University interested in backend engineering, cloud infrastructure, and AI-enabled software systems.
+I am a Computer Science student at Florida State University interested in software engineering, cloud infrastructure, and AI-enabled applications.
 
-I enjoy designing and building reliable backend systems, including scalable architectures for AI-assisted applications to cloud-native software solutions, and database-driven applications.
+I enjoy designing and building reliable software that solves real problems, from scalable backend systems and cloud-native applications to database-driven and web applications. I’m especially interested in building thoughtful, user-focused products and using AI-assisted development tools to improve how I build and solve problems.
 
 ## Featured Projects
 
