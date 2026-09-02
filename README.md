@@ -27,6 +27,16 @@ A backend-focused scheduling application designed to streamline employee schedul
 
 **Technologies:** Python, Flask, SQLite, SQL
 
+### 🖼️ [SmartGallery — Cloud Image Management Application](https://github.com/liahmeade/SmartGallery)
+
+A React-based cloud image management application built with AWS services for image upload, storage, and search.
+
+- Collaborated on a student development team to build a responsive React.js web application integrated with AWS services.
+- Implemented frontend validation, error boundaries, skeleton loaders, and user-facing error and empty states to improve reliability and user experience.
+- Refined the application's UI across desktop and mobile interfaces, improving layout consistency, loading transitions, and overall usability.
+
+**Technologies:** React.js, JavaScript, AWS, HTML/CSS
+
 
 ## Research
 
