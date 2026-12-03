@@ -28,6 +28,15 @@ A cloud-native AI travel planning application built with AWS serverless technolo
 
 **Technologies:** Python, AWS Lambda, API Gateway, DynamoDB, Cognito, S3
 
+### 🩻 [DermaMNIST — Medical Image Classification](https://github.com/liahmeade/DermaMNIST-Classification)
+
+A medical image classification project comparing traditional machine learning and neural network approaches for classifying skin lesion images across seven categories.
+
+- Implemented a Logistic Regression classifier using Scikit-learn and a multilayer perceptron (MLP) using PyTorch.
+- Preprocessed and evaluated 28×28 RGB medical images using training, validation, and test datasets.
+- Compared model performance using accuracy, precision, recall, F1-score, and confusion matrices, analyzing the impact of class imbalance on classification performance.
+
+**Technologies:** Python, NumPy, Scikit-learn, PyTorch, Matplotlib
 
 ### 📅 [ShiftSync — Shift Scheduling & Swap Management Application](https://github.com/liahmeade/ShiftSync)
 
