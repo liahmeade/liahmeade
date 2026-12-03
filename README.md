@@ -14,6 +14,8 @@ Undergraduate research project at Florida State University focused on designing,
 - Developed REST API endpoints, relational database models, JWT authentication, and patient-level access controls for secure clinical data management.
 - Evaluated backend performance through Locust load testing and database optimization, achieving approximately 40x lower average response latency.
 
+**Technologies:** Python, FastAPI, PostgreSQL, SQLAlchemy, Alembic, Gemini API, JWT, Argon2, Pydantic, Locust, Pandas, Matplotlib, Pytest
+
 ## Featured Projects
 
 ### ✈️ [Chronicle — AI-Powered Travel Planning Application](https://github.com/liahmeade/Chronicle-Official)
@@ -52,11 +54,11 @@ A React-based cloud image management application built with AWS services for ima
 
 **Languages:** Python, Java, C/C++, C#, JavaScript, SQL
 
-**Frameworks:** FastAPI, Flask, React.js, .NET
+**Frameworks & Libraries:** FastAPI, Flask, React.js, .NET, SQLAlchemy, Pydantic
 
-**Cloud & Databases:** AWS Lambda, API Gateway, DynamoDB, Cognito, S3, SQLite, MySQL
+**Cloud & Databases:** AWS Lambda, API Gateway, DynamoDB, Cognito, S3, PostgreSQL, SQLite, MySQL
 
-**Tools:** Git, Docker, Linux/Unix
+**Tools & Technologies:** Git, Docker, Linux/Unix, Alembic, Locust, Pytest, Pandas, Matplotlib, JWT, Argon2
 
 
 ## Connect With Me
