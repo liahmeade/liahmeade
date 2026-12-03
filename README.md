@@ -4,6 +4,16 @@ I am a Computer Science student at Florida State University interested in softwa
 
 I enjoy designing and building reliable software that solves real problems, from scalable backend systems and cloud-native applications to database-driven and web applications. I’m especially interested in building thoughtful, user-focused products and using AI-assisted development tools to improve how I build and solve problems.
 
+## Research
+
+### 🏥 [Honors in the Major — Scalable Backend for AI-Assisted Clinical Decision Support](https://github.com/liahmeade/AI-Assisted-Clinical-Decision-Support-System)
+
+Undergraduate research project at Florida State University focused on designing, implementing, and evaluating a scalable backend for AI-assisted emergency triage.
+
+- Designed and implemented a modular backend using FastAPI, PostgreSQL, and SQLAlchemy, integrating the Google Gemini API for structured clinical decision-support responses.
+- Developed REST API endpoints, relational database models, JWT authentication, and patient-level access controls for secure clinical data management.
+- Evaluated backend performance through Locust load testing and database optimization, achieving approximately 40x lower average response latency.
+
 ## Featured Projects
 
 ### ✈️ [Chronicle — AI-Powered Travel Planning Application](https://github.com/liahmeade/Chronicle-Official)
@@ -36,17 +46,6 @@ A React-based cloud image management application built with AWS services for ima
 - Refined the application's UI across desktop and mobile interfaces, improving layout consistency, loading transitions, and overall usability.
 
 **Technologies:** React.js, JavaScript, AWS, HTML/CSS
-
-
-## Research
-
-### Honors in the Major — Designing a Scalable Backend System for AI-Assisted Decision Support Tools
-
-Ongoing undergraduate research focused on designing and evaluating scalable backend architectures for AI-assisted decision support systems.
-
-- Designing API, database, and AI processing layers to support reliable system operation.
-- Evaluating scalability through load testing, performance benchmarking, and system analysis.
-- Exploring architectural strategies including modular design, asynchronous processing, and performance optimization.
 
 
 ## Technical Skills
