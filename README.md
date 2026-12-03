@@ -63,11 +63,11 @@ A React-based cloud image management application built with AWS services for ima
 
 **Languages:** Python, Java, C/C++, C#, JavaScript, SQL
 
-**Frameworks & Libraries:** FastAPI, Flask, React.js, .NET, SQLAlchemy, Pydantic
+**Frameworks & Libraries:** FastAPI, Flask, React.js, .NET, SQLAlchemy, Pydantic, PyTorch, Scikit-learn
 
 **Cloud & Databases:** AWS Lambda, API Gateway, DynamoDB, Cognito, S3, PostgreSQL, SQLite, MySQL
 
-**Tools & Technologies:** Git, Docker, Linux/Unix, Alembic, Locust, Pytest, Pandas, Matplotlib, JWT, Argon2
+**Tools & Technologies:** Git, Docker, Linux/Unix, Alembic, Locust, Pytest, NumPy, Pandas, Matplotlib, JWT, Argon2
 
 
 ## Connect With Me
